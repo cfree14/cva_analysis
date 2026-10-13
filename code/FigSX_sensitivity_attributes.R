@@ -49,5 +49,5 @@ g <- ggplot(data_orig, aes(y=factor(attribute, levels=atts), x=region)) +
   theme(axis.text.x = element_text(angle = 45, vjust = 1, hjust=1))
 g
 
- 
+
 
